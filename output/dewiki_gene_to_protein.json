@@ -1,0 +1,2797 @@
+[
+  {
+    "articles": [
+      "5-HT7-Rezeptor"
+    ],
+    "gene_qid": "Q18027451",
+    "gene_label_en": "HTR7",
+    "gene_label_de": "HTR7",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q21109355",
+    "recommended_protein_label": "5-hydroxytryptamine receptor 7",
+    "recommended_uniprot": [
+      "P34969"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21109355",
+        "label_en": "5-hydroxytryptamine receptor 7",
+        "label_de": "5-hydroxytryptamine receptor 7",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P34969"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[5-HT7-Rezeptor]] ([[:d:Q18027451|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[5-HT7-Rezeptor]] ([[:d:Q21109355|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Alpha-Enolase"
+    ],
+    "gene_qid": "Q14914002",
+    "gene_label_en": "ENO1",
+    "gene_label_de": "ENO1",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q21130998",
+    "recommended_protein_label": "Enolase 1",
+    "recommended_uniprot": [
+      "P06733"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21130998",
+        "label_en": "Enolase 1",
+        "label_de": "Enolase 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P06733"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Alpha-Enolase]] ([[:d:Q14914002|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Alpha-Enolase]] ([[:d:Q21130998|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Histidase"
+    ],
+    "gene_qid": "Q14914011",
+    "gene_label_en": "HAL",
+    "gene_label_de": "HAL",
+    "de_langs": 8,
+    "recommended_protein_qid": "Q30530",
+    "recommended_protein_label": "Histidine ammonia-lyase",
+    "recommended_uniprot": [
+      "P42357"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q30530",
+        "label_en": "Histidine ammonia-lyase",
+        "label_de": "Histidine ammonia-lyase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P42357"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Histidase]] ([[:d:Q14914011|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Histidase]] ([[:d:Q30530|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "CYP2C8"
+    ],
+    "gene_qid": "Q14916190",
+    "gene_label_en": "CYP2C8",
+    "gene_label_de": "CYP2C8",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q5014957",
+    "recommended_protein_label": "cytochrome P450 family 2 subfamily C member 8",
+    "recommended_uniprot": [
+      "P10632"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q73353547",
+        "label": "cytochrome P450 Family 2"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q5014957",
+        "label_en": "cytochrome P450 family 2 subfamily C member 8",
+        "label_de": "cytochrome P450 family 2 subfamily C member 8",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q73353547"
+        ],
+        "uniprot": [
+          "P10632"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[CYP2C8]] ([[:d:Q14916190|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[CYP2C8]] ([[:d:Q5014957|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Pyruvatdehydrogenase (lipoamid) alpha 1"
+    ],
+    "gene_qid": "Q18030427",
+    "gene_label_en": "PDHA1",
+    "gene_label_de": "PDHA1",
+    "de_langs": 5,
+    "recommended_protein_qid": "Q21118901",
+    "recommended_protein_label": "Pyruvate dehydrogenase E1 subunit alpha 1",
+    "recommended_uniprot": [
+      "P08559"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21118901",
+        "label_en": "Pyruvate dehydrogenase E1 subunit alpha 1",
+        "label_de": "Pyruvate dehydrogenase E1 subunit alpha 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P08559"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21144173",
+        "label_en": "Pyruvate dehydrogenase E1 component subunit alpha, somatic form, mitochondrial",
+        "label_de": "Pyruvate dehydrogenase E1 component subunit alpha, somatic form, mitochondrial",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q5JPT9"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Pyruvatdehydrogenase (lipoamid) alpha 1]] ([[:d:Q18030427|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Pyruvatdehydrogenase (lipoamid) alpha 1]] ([[:d:Q21118901|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "E3 binding protein"
+    ],
+    "gene_qid": "Q14912060",
+    "gene_label_en": "PDHX",
+    "gene_label_de": "PDHX",
+    "de_langs": 3,
+    "recommended_protein_qid": "Q5322400",
+    "recommended_protein_label": "Pyruvate dehydrogenase complex component X",
+    "recommended_uniprot": [
+      "O00330"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q5322400",
+        "label_en": "Pyruvate dehydrogenase complex component X",
+        "label_de": "Pyruvate dehydrogenase complex component X",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "O00330"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21141787",
+        "label_en": "Pyruvate dehydrogenase protein X component, mitochondrial",
+        "label_de": "Pyruvate dehydrogenase protein X component, mitochondrial",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "E9PRI6"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[E3 binding protein]] ([[:d:Q14912060|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[E3 binding protein]] ([[:d:Q5322400|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Pyruvatdehydrogenase (lipoamid) beta"
+    ],
+    "gene_qid": "Q18030429",
+    "gene_label_en": "PDHB",
+    "gene_label_de": "PDHB",
+    "de_langs": 3,
+    "recommended_protein_qid": "Q21118903",
+    "recommended_protein_label": "Pyruvate dehydrogenase E1 subunit beta",
+    "recommended_uniprot": [
+      "P11177"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21118903",
+        "label_en": "Pyruvate dehydrogenase E1 subunit beta",
+        "label_de": "Pyruvate dehydrogenase E1 subunit beta",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P11177"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Pyruvatdehydrogenase (lipoamid) beta]] ([[:d:Q18030429|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Pyruvatdehydrogenase (lipoamid) beta]] ([[:d:Q21118903|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Glucocorticoid-Rezeptor"
+    ],
+    "gene_qid": "Q14877410",
+    "gene_label_en": "NR3C1",
+    "gene_label_de": "NR3C1",
+    "de_langs": 18,
+    "recommended_protein_qid": "Q2663095",
+    "recommended_protein_label": "Nuclear receptor subfamily 3 group C member 1",
+    "recommended_uniprot": [
+      "P04150"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q2663095",
+        "label_en": "Nuclear receptor subfamily 3 group C member 1",
+        "label_de": "Glucocorticoid-Rezeptor",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P04150"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21149393",
+        "label_en": "Glucocorticoid receptor",
+        "label_de": "Glucocorticoid receptor",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q3MSN4"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21151026",
+        "label_en": "Glucocorticoid receptor",
+        "label_de": "Glucocorticoid receptor",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "F1D8N4"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Glucocorticoid-Rezeptor]] ([[:d:Q14877410|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Glucocorticoid-Rezeptor]] ([[:d:Q2663095|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "CYP1A1"
+    ],
+    "gene_qid": "Q14916461",
+    "gene_label_en": "CYP1A1",
+    "gene_label_de": "CYP1A1",
+    "de_langs": 10,
+    "recommended_protein_qid": "Q1407929",
+    "recommended_protein_label": "cytochrome P450 family 1 subfamily A member 1",
+    "recommended_uniprot": [
+      "P04798"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q76939952",
+        "label": "cytochrome P450 family 1"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q1407929",
+        "label_en": "cytochrome P450 family 1 subfamily A member 1",
+        "label_de": "cytochrome P450 family 1 subfamily A member 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q76939952"
+        ],
+        "uniprot": [
+          "P04798"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[CYP1A1]] ([[:d:Q14916461|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[CYP1A1]] ([[:d:Q1407929|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Cytochrom P450 2E1"
+    ],
+    "gene_qid": "Q14864434",
+    "gene_label_en": "CYP2E1",
+    "gene_label_de": "CYP2E1",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q4210020",
+    "recommended_protein_label": "cytochrome P450 family 2 subfamily E member 1",
+    "recommended_uniprot": [
+      "P05181"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q73353547",
+        "label": "cytochrome P450 Family 2"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q4210020",
+        "label_en": "cytochrome P450 family 2 subfamily E member 1",
+        "label_de": "CYP2E1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q73353547"
+        ],
+        "uniprot": [
+          "P05181"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21147412",
+        "label_en": "Cytochrome P450 2E1",
+        "label_de": "Cytochrome P450 2E1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "H0YGV5"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Cytochrom P450 2E1]] ([[:d:Q14864434|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Cytochrom P450 2E1]] ([[:d:Q4210020|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "5-HT6-Rezeptor"
+    ],
+    "gene_qid": "Q18027448",
+    "gene_label_en": "HTR6",
+    "gene_label_de": "HTR6",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q21109363",
+    "recommended_protein_label": "5-hydroxytryptamine receptor 6",
+    "recommended_uniprot": [
+      "P50406"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21109363",
+        "label_en": "5-hydroxytryptamine receptor 6",
+        "label_de": "5-hydroxytryptamine receptor 6",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P50406"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[5-HT6-Rezeptor]] ([[:d:Q18027448|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[5-HT6-Rezeptor]] ([[:d:Q21109363|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "5-HT5A-Rezeptor"
+    ],
+    "gene_qid": "Q18027445",
+    "gene_label_en": "HTR5A",
+    "gene_label_de": "HTR5A",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q21109359",
+    "recommended_protein_label": "5-hydroxytryptamine receptor 5A",
+    "recommended_uniprot": [
+      "P47898"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21109359",
+        "label_en": "5-hydroxytryptamine receptor 5A",
+        "label_de": "5-hydroxytryptamine receptor 5A",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P47898"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[5-HT5A-Rezeptor]] ([[:d:Q18027445|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[5-HT5A-Rezeptor]] ([[:d:Q21109359|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "5-HT2C-Rezeptor"
+    ],
+    "gene_qid": "Q18027437",
+    "gene_label_en": "HTR2C",
+    "gene_label_de": "HTR2C",
+    "de_langs": 8,
+    "recommended_protein_qid": "Q21108118",
+    "recommended_protein_label": "5-hydroxytryptamine receptor 2C",
+    "recommended_uniprot": [
+      "P28335"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21108118",
+        "label_en": "5-hydroxytryptamine receptor 2C",
+        "label_de": "5-Hydroxytryptamin-Rezeptor 2C",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P28335"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[5-HT2C-Rezeptor]] ([[:d:Q18027437|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[5-HT2C-Rezeptor]] ([[:d:Q21108118|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Aryl hydrocarbon receptor nuclear translocator"
+    ],
+    "gene_qid": "Q14905275",
+    "gene_label_en": "ARNT",
+    "gene_label_de": "ARNT",
+    "de_langs": 8,
+    "recommended_protein_qid": "Q4802695",
+    "recommended_protein_label": "Aryl hydrocarbon receptor nuclear translocator",
+    "recommended_uniprot": [
+      "P27540"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q58511544",
+        "label": "hypoxia-inducible factor 1"
+      },
+      {
+        "qid": "Q77938360",
+        "label": "nucleocytoplasmic transport proteins"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q4802695",
+        "label_en": "Aryl hydrocarbon receptor nuclear translocator",
+        "label_de": "Aryl hydrocarbon receptor nuclear translocator",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q58511544",
+          "Q77938360"
+        ],
+        "uniprot": [
+          "P27540"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Aryl hydrocarbon receptor nuclear translocator]] ([[:d:Q14905275|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Aryl hydrocarbon receptor nuclear translocator]] ([[:d:Q4802695|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "GHB-Rezeptor"
+    ],
+    "gene_qid": "Q18046181",
+    "gene_label_en": "SLC52A2",
+    "gene_label_de": "SLC52A2",
+    "de_langs": 8,
+    "recommended_protein_qid": "Q21100632",
+    "recommended_protein_label": "Solute carrier family 52 member 2",
+    "recommended_uniprot": [
+      "Q9HAB3"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21100632",
+        "label_en": "Solute carrier family 52 member 2",
+        "label_de": "Solute carrier family 52 member 2",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q9HAB3"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[GHB-Rezeptor]] ([[:d:Q18046181|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[GHB-Rezeptor]] ([[:d:Q21100632|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Versican"
+    ],
+    "gene_qid": "Q14888030",
+    "gene_label_en": "VCAN",
+    "gene_label_de": "VCAN",
+    "de_langs": 6,
+    "recommended_protein_qid": "Q7922674",
+    "recommended_protein_label": "Versican",
+    "recommended_uniprot": [
+      "P13611"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q7922674",
+        "label_en": "Versican",
+        "label_de": "Versican",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P13611"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21141113",
+        "label_en": "VCAN protein",
+        "label_de": "VCAN protein",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q86W61"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Versican]] ([[:d:Q14888030|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Versican]] ([[:d:Q7922674|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "SALL4"
+    ],
+    "gene_qid": "Q18042947",
+    "gene_label_en": "SALL4",
+    "gene_label_de": "SALL4",
+    "de_langs": 5,
+    "recommended_protein_qid": "Q21125159",
+    "recommended_protein_label": "spalt like transcription factor 4",
+    "recommended_uniprot": [
+      "Q9UJQ4"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21125159",
+        "label_en": "spalt like transcription factor 4",
+        "label_de": "spalt like transcription factor 4",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q9UJQ4"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21137168",
+        "label_en": "SALL4C",
+        "label_de": "SALL4C",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q6Y8G5"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[SALL4]] ([[:d:Q18042947|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[SALL4]] ([[:d:Q21125159|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "TRNA-Isopentenyltransferase"
+    ],
+    "gene_qid": "Q18041267",
+    "gene_label_en": "TRIT1",
+    "gene_label_de": "TRIT1",
+    "de_langs": 4,
+    "recommended_protein_qid": "Q21108044",
+    "recommended_protein_label": "TRNA isopentenyltransferase 1",
+    "recommended_uniprot": [
+      "Q9H3H1"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21108044",
+        "label_en": "TRNA isopentenyltransferase 1",
+        "label_de": "TRNA isopentenyltransferase 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q9H3H1"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21140924",
+        "label_en": "tRNA dimethylallyltransferase, mitochondrial",
+        "label_de": "tRNA dimethylallyltransferase, mitochondrial",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "S4R3U8"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[TRNA-Isopentenyltransferase]] ([[:d:Q18041267|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[TRNA-Isopentenyltransferase]] ([[:d:Q21108044|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "P2X1"
+    ],
+    "gene_qid": "Q18030314",
+    "gene_label_en": "P2RX1",
+    "gene_label_de": "P2RX1",
+    "de_langs": 2,
+    "recommended_protein_qid": "Q21118919",
+    "recommended_protein_label": "Purinergic receptor P2X 1",
+    "recommended_uniprot": [
+      "P51575"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21118919",
+        "label_en": "Purinergic receptor P2X 1",
+        "label_de": "Purinergic receptor P2X 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P51575"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[P2X1]] ([[:d:Q18030314|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[P2X1]] ([[:d:Q21118919|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "AlkB homolog 5 (ALKBH5)",
+      "ALKBH5"
+    ],
+    "gene_qid": "Q18041353",
+    "gene_label_en": "ALKBH5",
+    "gene_label_de": "ALKBH5",
+    "de_langs": 2,
+    "recommended_protein_qid": "Q21111313",
+    "recommended_protein_label": "AlkB homolog 5, RNA demethylase",
+    "recommended_uniprot": [
+      "Q6P6C2"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q73618990",
+        "label": "AlkB enzymes"
+      },
+      {
+        "qid": "Q76850239",
+        "label": "N-demethylating oxidoreductases"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21111313",
+        "label_en": "AlkB homolog 5, RNA demethylase",
+        "label_de": "AlkB homolog 5, RNA demethylase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q73618990",
+          "Q76850239"
+        ],
+        "uniprot": [
+          "Q6P6C2"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[AlkB homolog 5 (ALKBH5)]] ([[:d:Q18041353|wd]]) -",
+      "[[ALKBH5]] ([[:d:Q18041353|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[AlkB homolog 5 (ALKBH5)]] ([[:d:Q21111313|wd]]) -",
+      "[[ALKBH5]] ([[:d:Q21111313|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Insulinähnlicher Wachstumsfaktor-2"
+    ],
+    "gene_qid": "Q14874349",
+    "gene_label_en": "IGF2",
+    "gene_label_de": "IGF2",
+    "de_langs": 17,
+    "recommended_protein_qid": "Q2006984",
+    "recommended_protein_label": "Insulin like growth factor 2",
+    "recommended_uniprot": [
+      "P01344"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q2006984",
+        "label_en": "Insulin like growth factor 2",
+        "label_de": "Insulin like growth factor 2",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P01344"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Insulinähnlicher Wachstumsfaktor-2]] ([[:d:Q14874349|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Insulinähnlicher Wachstumsfaktor-2]] ([[:d:Q2006984|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Nicotinamid-Phosphoribosyltransferase"
+    ],
+    "gene_qid": "Q18035058",
+    "gene_label_en": "NAMPT",
+    "gene_label_de": "NAMPT",
+    "de_langs": 11,
+    "recommended_protein_qid": "Q3311023",
+    "recommended_protein_label": "Nicotinamide phosphoribosyltransferase",
+    "recommended_uniprot": [
+      "P43490"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q3311023",
+        "label_en": "Nicotinamide phosphoribosyltransferase",
+        "label_de": "Nicotinamide phosphoribosyltransferase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P43490"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21139801",
+        "label_en": "Nicotinamide phosphoribosyltransferase",
+        "label_de": "Nicotinamide phosphoribosyltransferase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "C9JG65"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Nicotinamid-Phosphoribosyltransferase]] ([[:d:Q18035058|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Nicotinamid-Phosphoribosyltransferase]] ([[:d:Q3311023|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Thymic Stromal Lymphopoietin"
+    ],
+    "gene_qid": "Q18048067",
+    "gene_label_en": "TSLP",
+    "gene_label_de": "TSLP",
+    "de_langs": 10,
+    "recommended_protein_qid": "Q1252223",
+    "recommended_protein_label": "Thymic stromal lymphopoietin",
+    "recommended_uniprot": [
+      "Q969D9"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q1252223",
+        "label_en": "Thymic stromal lymphopoietin",
+        "label_de": "Thymic stromal lymphopoietin",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q969D9"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Thymic Stromal Lymphopoietin]] ([[:d:Q18048067|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Thymic Stromal Lymphopoietin]] ([[:d:Q1252223|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Adenosylhomocysteinase"
+    ],
+    "gene_qid": "Q4353754",
+    "gene_label_en": "AHCY",
+    "gene_label_de": "AHCY",
+    "de_langs": 10,
+    "recommended_protein_qid": "Q21172649",
+    "recommended_protein_label": "Adenosylhomocysteinase",
+    "recommended_uniprot": [
+      "P23526"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q8054",
+        "label": "protein"
+      },
+      {
+        "qid": "Q96286",
+        "label": "hydrolase"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21172649",
+        "label_en": "Adenosylhomocysteinase",
+        "label_de": "Adenosylhomocysteinase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q8054",
+          "Q96286"
+        ],
+        "uniprot": [
+          "P23526"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Adenosylhomocysteinase]] ([[:d:Q4353754|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Adenosylhomocysteinase]] ([[:d:Q21172649|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Lysin-Histon-Methyltransferase 2A"
+    ],
+    "gene_qid": "Q18029164",
+    "gene_label_en": "KMT2A",
+    "gene_label_de": "KMT2A",
+    "de_langs": 10,
+    "recommended_protein_qid": "Q21102206",
+    "recommended_protein_label": "Lysine methyltransferase 2A",
+    "recommended_uniprot": [
+      "Q03164"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q66020913",
+        "label": "proto-oncogene protein"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21102206",
+        "label_en": "Lysine methyltransferase 2A",
+        "label_de": "Lysine methyltransferase 2A",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q66020913"
+        ],
+        "uniprot": [
+          "Q03164"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Lysin-Histon-Methyltransferase 2A]] ([[:d:Q18029164|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Lysin-Histon-Methyltransferase 2A]] ([[:d:Q21102206|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Smoothened Receptor"
+    ],
+    "gene_qid": "Q18031607",
+    "gene_label_en": "SMO",
+    "gene_label_de": "SMO",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q3271551",
+    "recommended_protein_label": "smoothened, frizzled class receptor",
+    "recommended_uniprot": [
+      "Q99835"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q41797887",
+        "label": "Frizzled cysteine-rich domain superfamily"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q3271551",
+        "label_en": "smoothened, frizzled class receptor",
+        "label_de": "smoothened, frizzled class receptor",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q41797887"
+        ],
+        "uniprot": [
+          "Q99835"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Smoothened Receptor]] ([[:d:Q18031607|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Smoothened Receptor]] ([[:d:Q3271551|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Cullin7"
+    ],
+    "gene_qid": "Q18034703",
+    "gene_label_en": "CUL7",
+    "gene_label_de": "CUL7",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q21117430",
+    "recommended_protein_label": "Cullin 7",
+    "recommended_uniprot": [
+      "Q14999"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21117430",
+        "label_en": "Cullin 7",
+        "label_de": "Cullin 7",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q14999"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Cullin7]] ([[:d:Q18034703|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Cullin7]] ([[:d:Q21117430|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Γ-Butyrobetainhydroxylase"
+    ],
+    "gene_qid": "Q18032920",
+    "gene_label_en": "BBOX1",
+    "gene_label_de": "BBOX1",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q3266583",
+    "recommended_protein_label": "Gamma-butyrobetaine hydroxylase 1",
+    "recommended_uniprot": [
+      "O75936"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q3266583",
+        "label_en": "Gamma-butyrobetaine hydroxylase 1",
+        "label_de": "Gamma-butyrobetaine hydroxylase 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "O75936"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Γ-Butyrobetainhydroxylase]] ([[:d:Q18032920|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Γ-Butyrobetainhydroxylase]] ([[:d:Q3266583|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Humane Neutrophilen-Elastase"
+    ],
+    "gene_qid": "Q14905648",
+    "gene_label_en": "ELANE",
+    "gene_label_de": "ELANE",
+    "de_langs": 9,
+    "recommended_protein_qid": "Q3721138",
+    "recommended_protein_label": "neutrophil elastase",
+    "recommended_uniprot": [
+      "P08246"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q3721138",
+        "label_en": "neutrophil elastase",
+        "label_de": "neutrophil elastase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P08246"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Humane Neutrophilen-Elastase]] ([[:d:Q14905648|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Humane Neutrophilen-Elastase]] ([[:d:Q3721138|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Kinase 5"
+    ],
+    "gene_qid": "Q18248262",
+    "gene_label_en": "CDK5",
+    "gene_label_de": "CDK5",
+    "de_langs": 8,
+    "recommended_protein_qid": "Q21116933",
+    "recommended_protein_label": "cyclin dependent kinase 5",
+    "recommended_uniprot": [
+      "Q00535"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q77034155",
+        "label": "CDC2-CDC28 kinases"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21116933",
+        "label_en": "cyclin dependent kinase 5",
+        "label_de": "Cyclinabhängige Kinase 5",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q77034155"
+        ],
+        "uniprot": [
+          "Q00535"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Kinase 5]] ([[:d:Q18248262|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Kinase 5]] ([[:d:Q21116933|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Serinracemase"
+    ],
+    "gene_qid": "Q14914217",
+    "gene_label_en": "SRR",
+    "gene_label_de": "SRR",
+    "de_langs": 8,
+    "recommended_protein_qid": "Q4417629",
+    "recommended_protein_label": "Serine racemase",
+    "recommended_uniprot": [
+      "Q9GZT4"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q75086668",
+        "label": "amino acid isomerases"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q4417629",
+        "label_en": "Serine racemase",
+        "label_de": "Serine racemase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q75086668"
+        ],
+        "uniprot": [
+          "Q9GZT4"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21145433",
+        "label_en": "Serine racemase",
+        "label_de": "Serine racemase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "I3L4B4"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Serinracemase]] ([[:d:Q14914217|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Serinracemase]] ([[:d:Q4417629|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "FLT3"
+    ],
+    "gene_qid": "Q14912399",
+    "gene_label_en": "FLT3",
+    "gene_label_de": "FLT3",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q5009781",
+    "recommended_protein_label": "fms related receptor tyrosine kinase 3",
+    "recommended_uniprot": [
+      "P36888"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q420511",
+        "label": "receptor tyrosine kinase"
+      },
+      {
+        "qid": "Q66020913",
+        "label": "proto-oncogene protein"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q5009781",
+        "label_en": "fms related receptor tyrosine kinase 3",
+        "label_de": "fms related receptor tyrosine kinase 3",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q420511",
+          "Q66020913"
+        ],
+        "uniprot": [
+          "P36888"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[FLT3]] ([[:d:Q14912399|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[FLT3]] ([[:d:Q5009781|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "BCL11A"
+    ],
+    "gene_qid": "Q18040602",
+    "gene_label_en": "BCL11A",
+    "gene_label_de": "BCL11A",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q21105439",
+    "recommended_protein_label": "BAF chromatin remodeling complex subunit BCL11A",
+    "recommended_uniprot": [
+      "Q9H165"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21105439",
+        "label_en": "BAF chromatin remodeling complex subunit BCL11A",
+        "label_de": "BAF chromatin remodeling complex subunit BCL11A",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q9H165"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[BCL11A]] ([[:d:Q18040602|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[BCL11A]] ([[:d:Q21105439|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Thyroxine 5-deiodinase"
+    ],
+    "gene_qid": "Q17914006",
+    "gene_label_en": "DIO3",
+    "gene_label_de": "DIO3",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q7799783",
+    "recommended_protein_label": "iodothyronine deiodinase 3",
+    "recommended_uniprot": [
+      "P55073"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q8047",
+        "label": "enzyme"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q7799783",
+        "label_en": "iodothyronine deiodinase 3",
+        "label_de": "iodothyronine deiodinase 3",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q8047"
+        ],
+        "uniprot": [
+          "P55073"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Thyroxine 5-deiodinase]] ([[:d:Q17914006|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Thyroxine 5-deiodinase]] ([[:d:Q7799783|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Brevican"
+    ],
+    "gene_qid": "Q18045470",
+    "gene_label_en": "BCAN",
+    "gene_label_de": "BCAN",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q21121878",
+    "recommended_protein_label": "brevican",
+    "recommended_uniprot": [
+      "Q96GW7"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q76741349",
+        "label": "hyalectins"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21121878",
+        "label_en": "brevican",
+        "label_de": "brevican",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q76741349"
+        ],
+        "uniprot": [
+          "Q96GW7"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Brevican]] ([[:d:Q18045470|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Brevican]] ([[:d:Q21121878|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "LTA4-Hydrolase"
+    ],
+    "gene_qid": "Q6534531",
+    "gene_label_en": "LTA4H",
+    "gene_label_de": "LTA4H",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q21104634",
+    "recommended_protein_label": "Leukotriene A4 hydrolase",
+    "recommended_uniprot": [
+      "P09960"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21104634",
+        "label_en": "Leukotriene A4 hydrolase",
+        "label_de": "Leukotriene A4 hydrolase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P09960"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[LTA4-Hydrolase]] ([[:d:Q6534531|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[LTA4-Hydrolase]] ([[:d:Q21104634|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "LTC4-Synthase"
+    ],
+    "gene_qid": "Q14913409",
+    "gene_label_en": "LTC4S",
+    "gene_label_de": "LTC4S",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q6534538",
+    "recommended_protein_label": "leukotriene C4 synthase",
+    "recommended_uniprot": [
+      "Q16873"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q6534538",
+        "label_en": "leukotriene C4 synthase",
+        "label_de": "leukotriene C4 synthase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q16873"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[LTC4-Synthase]] ([[:d:Q14913409|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[LTC4-Synthase]] ([[:d:Q6534538|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Oxytocin-Rezeptor"
+    ],
+    "gene_qid": "Q14908140",
+    "gene_label_en": "OXTR",
+    "gene_label_de": "OXTR",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q6590443",
+    "recommended_protein_label": "oxytocin receptor",
+    "recommended_uniprot": [
+      "P30559"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q6590443",
+        "label_en": "oxytocin receptor",
+        "label_de": "Oxytocin-RezeptorE",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P30559"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Oxytocin-Rezeptor]] ([[:d:Q14908140|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Oxytocin-Rezeptor]] ([[:d:Q6590443|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "ChREBP"
+    ],
+    "gene_qid": "Q18039976",
+    "gene_label_en": "MLXIPL",
+    "gene_label_de": "MLXIPL",
+    "de_langs": 6,
+    "recommended_protein_qid": "Q21119477",
+    "recommended_protein_label": "MLX interacting protein like",
+    "recommended_uniprot": [
+      "Q9NP71"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21119477",
+        "label_en": "MLX interacting protein like",
+        "label_de": "MLX interacting protein like",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q9NP71"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21149697",
+        "label_en": "Carbohydrate-responsive element-binding protein",
+        "label_de": "Carbohydrate-responsive element-binding protein",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "H7C1V3"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[ChREBP]] ([[:d:Q18039976|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[ChREBP]] ([[:d:Q21119477|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Constitutive androstane receptor"
+    ],
+    "gene_qid": "Q14905078",
+    "gene_label_en": "NR1I3",
+    "gene_label_de": "NR1I3",
+    "de_langs": 6,
+    "recommended_protein_qid": "Q1500004",
+    "recommended_protein_label": "Nuclear receptor subfamily 1 group I member 3",
+    "recommended_uniprot": [
+      "Q14994"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q117980",
+        "label": "intracellular receptor"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q1500004",
+        "label_en": "Nuclear receptor subfamily 1 group I member 3",
+        "label_de": "Nuclear receptor subfamily 1 group I member 3",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q117980"
+        ],
+        "uniprot": [
+          "Q14994"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21141109",
+        "label_en": "Constitutive androstane receptor SV10",
+        "label_de": "Constitutive androstane receptor SV10",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q6GZ81"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Constitutive androstane receptor]] ([[:d:Q14905078|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Constitutive androstane receptor]] ([[:d:Q1500004|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Carboxylesterase 1"
+    ],
+    "gene_qid": "Q5038079",
+    "gene_label_en": "CES1",
+    "gene_label_de": "CES1",
+    "de_langs": 6,
+    "recommended_protein_qid": "Q21114088",
+    "recommended_protein_label": "Carboxylesterase 1",
+    "recommended_uniprot": [
+      "P23141"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21114088",
+        "label_en": "Carboxylesterase 1",
+        "label_de": "Carboxylesterase 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P23141"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21141092",
+        "label_en": "Liver carboxylesterase 1",
+        "label_de": "Liver carboxylesterase 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "H3BQR4"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Carboxylesterase 1]] ([[:d:Q5038079|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Carboxylesterase 1]] ([[:d:Q21114088|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Neurocan"
+    ],
+    "gene_qid": "Q15996896",
+    "gene_label_en": "NCAN",
+    "gene_label_de": "NCAN",
+    "de_langs": 6,
+    "recommended_protein_qid": "Q21118823",
+    "recommended_protein_label": "neurocan",
+    "recommended_uniprot": [
+      "O14594"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21118823",
+        "label_en": "neurocan",
+        "label_de": "neurocan",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "O14594"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Neurocan]] ([[:d:Q15996896|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Neurocan]] ([[:d:Q21118823|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Gammaglutamylhydrolase"
+    ],
+    "gene_qid": "Q18033470",
+    "gene_label_en": "GGH",
+    "gene_label_de": "GGH",
+    "de_langs": 6,
+    "recommended_protein_qid": "Q12357554",
+    "recommended_protein_label": "Gamma-glutamyl hydrolase",
+    "recommended_uniprot": [
+      "Q92820"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q12357554",
+        "label_en": "Gamma-glutamyl hydrolase",
+        "label_de": "Gamma-glutamyl hydrolase",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "Q92820"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Gammaglutamylhydrolase]] ([[:d:Q18033470|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Gammaglutamylhydrolase]] ([[:d:Q12357554|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Nuclear receptor related 1"
+    ],
+    "gene_qid": "Q15312256",
+    "gene_label_en": "NR4A2",
+    "gene_label_de": "NR4A2",
+    "de_langs": 6,
+    "recommended_protein_qid": "Q11694893",
+    "recommended_protein_label": "nuclear receptor subfamily 4 group A member 2",
+    "recommended_uniprot": [
+      "P43354"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q2496179",
+        "label": "orphan receptor"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q11694893",
+        "label_en": "nuclear receptor subfamily 4 group A member 2",
+        "label_de": "nuclear receptor subfamily 4 group A member 2",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q2496179"
+        ],
+        "uniprot": [
+          "P43354"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21114041",
+        "label_en": "Nuclear receptor related 1",
+        "label_de": "Nuclear receptor related 1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "F1D8N6"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Nuclear receptor related 1]] ([[:d:Q15312256|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Nuclear receptor related 1]] ([[:d:Q11694893|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Cytochrom P450 2A6"
+    ],
+    "gene_qid": "Q14874295",
+    "gene_label_en": "CYP2A6",
+    "gene_label_de": "CYP2A6",
+    "de_langs": 5,
+    "recommended_protein_qid": "Q5014953",
+    "recommended_protein_label": "cytochrome P450 family 2 subfamily A member 6",
+    "recommended_uniprot": [
+      "P11509"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q73353547",
+        "label": "cytochrome P450 Family 2"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q5014953",
+        "label_en": "cytochrome P450 family 2 subfamily A member 6",
+        "label_de": "CYP2A6",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q73353547"
+        ],
+        "uniprot": [
+          "P11509"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Cytochrom P450 2A6]] ([[:d:Q14874295|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Cytochrom P450 2A6]] ([[:d:Q5014953|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Gallensalz-Exportpumpe"
+    ],
+    "gene_qid": "Q15315873",
+    "gene_label_en": "ABCB11",
+    "gene_label_de": "ABCB11",
+    "de_langs": 5,
+    "recommended_protein_qid": "Q4650061",
+    "recommended_protein_label": "ATP binding cassette subfamily B member 11",
+    "recommended_uniprot": [
+      "O95342"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q99755548",
+        "label": "ATP binding cassette transporter, subfamily B"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q4650061",
+        "label_en": "ATP binding cassette subfamily B member 11",
+        "label_de": "ATP binding cassette subfamily B member 11",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q99755548"
+        ],
+        "uniprot": [
+          "O95342"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Gallensalz-Exportpumpe]] ([[:d:Q15315873|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Gallensalz-Exportpumpe]] ([[:d:Q4650061|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Ghrelin-Rezeptor"
+    ],
+    "gene_qid": "Q14914301",
+    "gene_label_en": "GHSR",
+    "gene_label_de": "GHSR",
+    "de_langs": 5,
+    "recommended_protein_qid": "Q5611755",
+    "recommended_protein_label": "growth hormone secretagogue receptor",
+    "recommended_uniprot": [
+      "Q92847"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q38173",
+        "label": "G protein-coupled recepteishon"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q5611755",
+        "label_en": "growth hormone secretagogue receptor",
+        "label_de": "growth hormone secretagogue receptor",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q38173"
+        ],
+        "uniprot": [
+          "Q92847"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Ghrelin-Rezeptor]] ([[:d:Q14914301|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Ghrelin-Rezeptor]] ([[:d:Q5611755|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "OATP1B3"
+    ],
+    "gene_qid": "Q18038824",
+    "gene_label_en": "SLCO1B3",
+    "gene_label_de": "SLCO1B3",
+    "de_langs": 4,
+    "recommended_protein_qid": "Q21125248",
+    "recommended_protein_label": "solute carrier organic anion transporter family member 1B3",
+    "recommended_uniprot": [
+      "Q9NPD5"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q1401099",
+        "label": "solute carrier family"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21125248",
+        "label_en": "solute carrier organic anion transporter family member 1B3",
+        "label_de": "solute carrier organic anion transporter family member 1B3",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q1401099"
+        ],
+        "uniprot": [
+          "Q9NPD5"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[OATP1B3]] ([[:d:Q18038824|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[OATP1B3]] ([[:d:Q21125248|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Formylpeptidrezeptor 2"
+    ],
+    "gene_qid": "Q5470358",
+    "gene_label_en": "FPR2",
+    "gene_label_de": "FPR2",
+    "de_langs": 4,
+    "recommended_protein_qid": "Q21107443",
+    "recommended_protein_label": "Formyl peptide receptor 2",
+    "recommended_uniprot": [
+      "P25090"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21107443",
+        "label_en": "Formyl peptide receptor 2",
+        "label_de": "Formyl peptide receptor 2",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P25090"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q21141669",
+        "label_en": "N-formyl peptide receptor 2",
+        "label_de": "N-formyl peptide receptor 2",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "M0QZ89"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Formylpeptidrezeptor 2]] ([[:d:Q5470358|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Formylpeptidrezeptor 2]] ([[:d:Q21107443|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Monocarboxylat-Transporter 8"
+    ],
+    "gene_qid": "Q18031570",
+    "gene_label_en": "SLC16A2",
+    "gene_label_de": "SLC16A2",
+    "de_langs": 4,
+    "recommended_protein_qid": "Q21108948",
+    "recommended_protein_label": "Solute carrier family 16 member 2",
+    "recommended_uniprot": [
+      "P36021"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 2,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21108948",
+        "label_en": "Solute carrier family 16 member 2",
+        "label_de": "Solute carrier family 16 member 2",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P36021"
+        ],
+        "sitelinks": 2,
+        "is_human": true
+      },
+      {
+        "qid": "Q21141614",
+        "label_en": "Monocarboxylate transporter 8",
+        "label_de": "Monocarboxylate transporter 8",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "K7ELT4"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Monocarboxylat-Transporter 8]] ([[:d:Q18031570|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Monocarboxylat-Transporter 8]] ([[:d:Q21108948|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Organischer Anionentransporter Typ 1"
+    ],
+    "gene_qid": "Q18034026",
+    "gene_label_en": "SLC22A6",
+    "gene_label_de": "SLC22A6",
+    "de_langs": 3,
+    "recommended_protein_qid": "Q21111553",
+    "recommended_protein_label": "Solute carrier family 22 member 6",
+    "recommended_uniprot": [
+      "Q4U2R8"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q2853339",
+        "label": "antiporter"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q21111553",
+        "label_en": "Solute carrier family 22 member 6",
+        "label_de": "OAT1",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [
+          "Q2853339"
+        ],
+        "uniprot": [
+          "Q4U2R8"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Organischer Anionentransporter Typ 1]] ([[:d:Q18034026|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Organischer Anionentransporter Typ 1]] ([[:d:Q21111553|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Oxytocin-Neurophysin"
+    ],
+    "gene_qid": "Q14820911",
+    "gene_label_en": "OXT",
+    "gene_label_de": "OXT",
+    "de_langs": 2,
+    "recommended_protein_qid": "Q11938629",
+    "recommended_protein_label": "Oxytocin/neurophysin I prepropeptide",
+    "recommended_uniprot": [
+      "P01178"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [
+      {
+        "qid": "Q109559114",
+        "label": "biogenic cyclopeptide"
+      },
+      {
+        "qid": "Q4144484",
+        "label": "posterior pituitary hormones"
+      }
+    ],
+    "all_p688_candidates": [
+      {
+        "qid": "Q11938629",
+        "label_en": "Oxytocin/neurophysin I prepropeptide",
+        "label_de": "Oxytocin/neurophysin I prepropeptide",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P01178"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      },
+      {
+        "qid": "Q169960",
+        "label_en": "oxytocin",
+        "label_de": "Oxytocin",
+        "p31": [
+          "Q113145171"
+        ],
+        "p703": [
+          "Q11038356",
+          "Q38459275"
+        ],
+        "p279": [
+          "Q109559114",
+          "Q4144484"
+        ],
+        "uniprot": [],
+        "sitelinks": 74,
+        "is_human": false
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Oxytocin-Neurophysin]] ([[:d:Q14820911|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Oxytocin-Neurophysin]] ([[:d:Q11938629|wd]]) -"
+    ]
+  },
+  {
+    "articles": [
+      "Flavin-enthaltende Monooxygenase 3"
+    ],
+    "gene_qid": "Q14914444",
+    "gene_label_en": "FMO3",
+    "gene_label_de": "FMO3",
+    "de_langs": 7,
+    "recommended_protein_qid": "Q5458076",
+    "recommended_protein_label": "Flavin containing dimethylaniline monoxygenase 3",
+    "recommended_uniprot": [
+      "P31513"
+    ],
+    "recommended_taxon": [
+      "Q15978631"
+    ],
+    "recommended_sitelinks": 0,
+    "parent_p279_classes": [],
+    "all_p688_candidates": [
+      {
+        "qid": "Q5458076",
+        "label_en": "Flavin containing dimethylaniline monoxygenase 3",
+        "label_de": "Flavin containing dimethylaniline monoxygenase 3",
+        "p31": [
+          "Q8054"
+        ],
+        "p703": [
+          "Q15978631"
+        ],
+        "p279": [],
+        "uniprot": [
+          "P31513"
+        ],
+        "sitelinks": 0,
+        "is_human": true
+      }
+    ],
+    "live_wikitext_lines": [
+      "[[Flavin-enthaltende Monooxygenase 3]] ([[:d:Q14914444|wd]]) -"
+    ],
+    "proposed_wikitext_lines": [
+      "[[Flavin-enthaltende Monooxygenase 3]] ([[:d:Q5458076|wd]]) -"
+    ]
+  }
+]

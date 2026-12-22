@@ -1,0 +1,10 @@
+[project]
+name = "redaktion-chemie-wd"
+version = "0.1.0"
+description = "Archival triage scripts and QuickStatements 3.0 batches for German Wikipedia Redaktion Chemie Wikidata warnings"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
